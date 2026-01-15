@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>サイコロ</title>
+<style>
+  body {
+    text-align: center;
+    font-family: sans-serif;
+    margin-top: 100px;
+  }
+  button {
+    font-size: 24px;
+    padding: 15px 30px;
+  }
+  #result {
+    font-size: 80px;
+    margin-top: 30px;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>🎲 サイコロ</h1>
+<button onclick="rollDice()">サイコロを振る</button>
+<div id="result">?</div>
+
+<script>
+function rollDice() {
+  const number = Math.floor(Math.random() * 6) + 1;
+  document.getElementById("result").textContent = number;
+}
+</script>
+
+</body>
+</html>
